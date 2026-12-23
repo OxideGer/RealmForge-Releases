@@ -1,0 +1,28 @@
+# Known issues
+- Quick Install is a guided wizard: it detects stages and opens the page for the next one; a fully automatic one-click chain through all stages is planned. The system check stage counts only once it ran in the current session.
+- GPU memory from WMI is capped at 4 GB (AdapterRAM is 32-bit) – shown as 'at least'.
+- 28 of the 30 languages are machine-assisted translations, not reviewed by native speakers; the layout has not been checked in every language (long words may be cut off). Logs, the Build Center result detail line and output from external tools stay English.
+- Artwork: only the app icon (assets/icon.xaml), also used in the sidebar.
+- Not tested on a clean Windows installation (VM). The end-to-end tests ran on one Windows 11 PC.
+- winget offers OpenSSL 4.x; ForeverCore CI uses 3.x. A build against 4.x is untested.
+- Dependency installation tested for real only with Ninja (no UAC); installers that need admin rights, cancel and restart are untested.
+- Source page: updates check out in place (no staging folder yet); conflicts with local changes stop with a message, no merge help.
+- Build Center: the result detail line (e.g. "Build verified.") is English only; the headline is translated. Suggested thread count only appears after the system check ran.
+- Database: the first worldserver start applies about 1500+ SQL updates and takes a long time (real run: 3:15 incl. updates; the Server page shows a hint while waiting).
+- Server: account creation is manual (commands shown, typed into the worldserver console). Starting the game client is not done by RealmForge (needs Play-WoWForever.ps1 from the repack).
+- Server: hosting for other PCs (BindIP 0.0.0.0, realmlist address, firewall, friend kit) is not offered; RealmForge sets up local play only.
+- Server: a status probe by TCP connect made bnetserver log "SSL Handshake failed" lines; fixed by reading the TCP table.
+- Backup: scheduled backups and compression are not implemented (shown as planned). Backups are plain folders (about 1 GB for ForeverCore, mostly the world database).
+- Backup while servers run: each database dump is consistent on its own (--single-transaction), but not across databases; RealmForge warns and recommends stopping first. Pre-update backups are always taken with the servers stopped.
+- Update Center: only fast-forward updates of the checked-out branch; local changes or local commits block the update (shown with the reason). Module, profile and RealmForge self-updates are planned.
+- Update Center: a failed build leaves the source on the new commits (the running server is untouched). A rollback restores programs, configs and databases, not the source checkout.
+- Update Center: every update builds in "<source>-build-staging"; the first one is a full build.
+- Diagnostics: no automatic repairs (each finding opens the page that owns the fix), no compiler error analysis, no module conflict check, no check for missing database updates before a start (the server-log scan reports it after a start). Disk/RAM thresholds are rough guidance, not benchmarks.
+- Support report: redaction removes known secrets, connection-string passwords, password-like values, e-mail addresses and the Windows user name; other personal text in logs (e.g. character names) stays — the user reviews and edits the text before saving.
+- Server: no button to remove the trusted login CA or the hosts entry (documented manual steps in INSTALL.md).
+- TortoiseBots Forever: worldserver logs "Missing name TortoiseBots.* in config file" warnings and uses the defaults; the module's tortoisebots.conf.dist is not copied because where the module reads it from is not verified yet.
+- Stopping servers from inside a console process (e.g. the opt-in server test under dotnet test) can end that process, because the stop briefly attaches to the server console; the windowed app is not affected.
+- TortoiseBots: the core also writes its build output into <source>/bin, which its .gitignore does not cover, so the source shows untracked files.
+- TortoiseBots: `mangosd --version` crashes; the build check runs `realmd --version` only.
+- TortoiseBots: mmaps take about 45 minutes and 2.4 GB; without them the bot module stops the server (navmesh assert).
+- TortoiseBots: the Turtle WoW client found for testing matches the official manifest, but 14 of 158 extracted DBC files differ from the core's expected hashes (patch-9 is not the official hotfix). RealmForge reports this after extraction.

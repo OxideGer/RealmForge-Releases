@@ -1,0 +1,20 @@
+RealmForge uses the following third-party components. License data was read from each package's NuGet metadata.
+
+Component                                        Version  License     Copyright / Project
+CommunityToolkit.Mvvm                            8.4.2    MIT         (c) .NET Foundation and Contributors - https://github.com/CommunityToolkit/dotnet
+Microsoft.Extensions.DependencyInjection         11.0.1   MIT         (c) Microsoft Corporation - https://dot.net/
+Microsoft.Extensions.DependencyInjection.Abstr.  11.0.1   MIT         (c) Microsoft Corporation - https://dot.net/
+Serilog                                          4.4.2    Apache-2.0  Copyright (c) Serilog Contributors - https://serilog.net/
+Serilog.Sinks.File                               8.0.0    Apache-2.0  Serilog Contributors - https://github.com/serilog/serilog
+Material Icons (Discord and coffee symbols)               Apache-2.0  Copyright (c) Google LLC - https://fonts.google.com/icons
+System.CodeDom                                   11.0.1   MIT         (c) Microsoft Corporation - https://dot.net/
+System.Management                                11.0.1   MIT         (c) Microsoft Corporation - https://dot.net/
+System.Security.Cryptography.ProtectedData       11.0.1   MIT         (c) Microsoft Corporation - https://dot.net/
+.NET runtime and Windows Desktop (WPF), bundled  10       MIT         (c) .NET Foundation and Contributors - https://github.com/dotnet
+
+License texts: MIT - https://opensource.org/license/mit ; Apache-2.0 - https://www.apache.org/licenses/LICENSE-2.0
+
+Not bundled - installed or downloaded on your PC only when you start it, from the vendor's official source, under the
+vendor's own license: Git, CMake, Visual Studio Build Tools, Boost, OpenSSL, MySQL, Ninja (via winget), the server
+source code (ForeverCore, TortoiseBots, TortoiseBotsForever) and their database release files.
+No game client and no game data are included or downloaded.

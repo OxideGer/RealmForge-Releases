@@ -1,0 +1,32 @@
+﻿RealmForge - Freeware License
+Copyright © 2026 Tempritscher (OxideGer). All rights reserved.
+
+1. Use. You may download, install and run the unmodified application free of
+   charge, on any number of your own computers, to install, build, run and
+   maintain your own servers.
+
+2. Your files. Servers, backups and reports you create with the application
+   are yours. The server projects, tools and game clients it installs or uses
+   keep their own licenses; this license does not limit your rights in them.
+
+3. Not permitted without prior written consent of the rights holder: selling or
+   renting the application, offering it as a paid download or as part of a paid
+   package, uploading it elsewhere or otherwise redistributing it, publishing
+   modified versions, removing credits or this notice, or presenting it as
+   your own work. Please share the link to the official download instead.
+
+4. Source code. The source code is not part of this license. Decompiling or
+   reverse engineering is permitted only where mandatory law allows it.
+
+5. Third-party components keep their own licenses, which take precedence for
+   those components. See THIRD_PARTY_NOTICES.txt.
+
+6. No warranty. The application is provided free of charge and "as is". Keep
+   backups of your server files. To the extent permitted by law, the rights
+   holder is not liable for damage caused by its use. Liability for intent and
+   gross negligence, for injury to life, body or health, and all other
+   mandatory statutory rights remain unaffected.
+
+7. Unofficial fan project. Not affiliated with, endorsed or sponsored by
+   Blizzard Entertainment. World of Warcraft and Warcraft are trademarks of
+   Blizzard Entertainment, Inc.
