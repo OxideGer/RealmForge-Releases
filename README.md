@@ -10,7 +10,7 @@ A Windows desktop app that takes you from an empty PC to a running private WoW s
 dependencies, source code, build, game data, database, configuration and first start, guided step by step.
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0078D6)
-![Version](https://img.shields.io/badge/version-1.0.0-E9B95C)
+![Version](https://img.shields.io/badge/version-1.1.0-E9B95C)
 ![License](https://img.shields.io/badge/license-freeware-blue)
 ![Languages](https://img.shields.io/badge/UI-30%20languages-4CAF50)
 
@@ -20,7 +20,7 @@ dependencies, source code, build, game data, database, configuration and first s
   <img src="images/screenshot-quick-install.png" alt="Quick Install: all stages of a server installation in one list" width="900">
 </p>
 
-**[⬇ Download RealmForge 1.0.0](https://github.com/OxideGer/RealmForge-Releases/releases/tag/v1.0.0)**
+**[⬇ Download RealmForge 1.1.0](https://github.com/OxideGer/RealmForge-Releases/releases/tag/v1.1.0)**
 
 > **Note.** Planned features are marked as *planned* in the app. See the [known issues](KNOWN_ISSUES.md) before you start.
 
@@ -44,6 +44,7 @@ administrator rights unless Windows asks you for a single operation, and the ser
 | **ForeverCore**: TrinityCore-based server for the WoW Forever client, with the optional PlayerbotV2 (ForeverBots) module | Classic 1.60.1 (build 70938) | [Karrz1/ForeverCore](https://github.com/Karrz1/ForeverCore), branch `forever` |
 | **TortoiseBotsForever**: TortoiseBots player bots ported to ForeverCore, built as a module of the `forever` branch | Classic 1.60.1 (build 70938) | [TortoiseBotsForever](https://gitlab.com/tortoisebots/TortoiseBotsForever), branch `dev` |
 | **TortoiseBots**: player bots module for the Tortoise WoW core, built into it as a static module | 1.18.1 (build 7272) | [TortoiseBots](https://gitlab.com/tortoisebots/TortoiseBots), branch `main` |
+| **dev-ForeverCore**: beta server by Tempritscher (OxideGer), ForeverCore with 14 modules to choose from (bots, Dungeon Ascension, Massive Battlegrounds, Black Market and more). It can change at any time | Classic 1.60.1 (build 71542) | [OxideGer/ForeverCore](https://github.com/OxideGer/ForeverCore/tree/dev-ForeverCore), branch `dev-ForeverCore` |
 
 Each project is described by a versioned profile in `ProjectProfiles`, pinned to the commit it was
 verified against.
@@ -106,9 +107,9 @@ machine-assisted and not yet reviewed by native speakers.
 - Internet access, and your own "legal" game client.
 
 **Install**
-1. Download the setup or the portable ZIP from the [release page](https://github.com/OxideGer/RealmForge-Releases/releases/tag/v1.0.0) and check it against the SHA256SUMS file:
+1. Download the setup or the portable ZIP from the [release page](https://github.com/OxideGer/RealmForge-Releases/releases/tag/v1.1.0) and check it against the SHA256SUMS file:
    ```powershell
-   Get-FileHash RealmForge-1.0.0-win-x64-setup.exe
+   Get-FileHash RealmForge-1.1.0-win-x64-setup.exe
    ```
 2. Run the setup. It installs for your user only and needs no administrator rights. You can also unzip the portable
    edition anywhere and start `RealmForge.App.exe`.
@@ -130,7 +131,7 @@ More: [Install](INSTALL.md) · [User Guide](USER_GUIDE.md) ·
 
 ## Help and downloads
 
-- Download only from the [releases of this page](https://github.com/OxideGer/RealmForge-Releases/releases/tag/v1.0.0) and compare the file with the SHA256SUMS file.
+- Download only from the [releases of this page](https://github.com/OxideGer/RealmForge-Releases/releases/tag/v1.1.0) and compare the file with the SHA256SUMS file.
 - If your antivirus reports a file, do not run it. Tell us the file name and the name of the detection on Discord.
 - Questions and feedback: [ForeverCore Discord](https://discord.gg/vXBKZTMGVr)
 - Like the app? [Buy me a coffee](https://www.paypal.com/paypalme/tempritscher/1) ☕

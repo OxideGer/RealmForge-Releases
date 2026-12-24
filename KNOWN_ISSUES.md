@@ -1,4 +1,6 @@
 # Known issues
+- ForeverCore with branch forever-bots: ticking PlayerbotV2 alone is not enough. LazyKey must be ticked too, and the `playerbot` database is not created. dev-ForeverCore does both.
+- dev-ForeverCore: add-ons are not copied into the client; they are in `src/modules/*/Addon` of the source. The Register Panel is built but stays off until its bind address and port are set.
 - Quick Install is a guided wizard: it detects stages and opens the page for the next one; a fully automatic one-click chain through all stages is planned. The system check stage counts only once it ran in the current session.
 - GPU memory from WMI is capped at 4 GB (AdapterRAM is 32-bit) – shown as 'at least'.
 - 28 of the 30 languages are machine-assisted translations, not reviewed by native speakers; the layout has not been checked in every language (long words may be cut off). Logs, the Build Center result detail line and output from external tools stay English.

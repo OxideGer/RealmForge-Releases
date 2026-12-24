@@ -1,4 +1,4 @@
-# Installing RealmForge 1.0.0
+# Installing RealmForge 1.1.0
 
 ## Requirements
 - Windows 10 (1809) or Windows 11, 64-bit. No .NET installation needed (it is bundled).
@@ -9,13 +9,13 @@
 - Your own legal game client (for extracting game data).
 
 ## Installer
-1. Check the download: `Get-FileHash RealmForge-1.0.0-win-x64-setup.exe` must match the line in
-   `RealmForge-1.0.0-win-x64-SHA256SUMS.txt`.
+1. Check the download: `Get-FileHash RealmForge-1.1.0-win-x64-setup.exe` must match the line in
+   `RealmForge-1.1.0-win-x64-SHA256SUMS.txt`.
 2. Run the setup. It installs for your user only (`%LOCALAPPDATA%\Programs\RealmForge`) and does not need
    administrator rights. Windows SmartScreen may warn because RealmForge is not code-signed.
 
 ## Portable edition
-Unzip `RealmForge-1.0.0-win-x64-portable.zip` anywhere and start `RealmForge.App.exe`.
+Unzip `RealmForge-1.1.0-win-x64-portable.zip` anywhere and start `RealmForge.App.exe`.
 Settings, logs and stored passwords still go to `%LOCALAPPDATA%\RealmForge`.
 
 ## Uninstall

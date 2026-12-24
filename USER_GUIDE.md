@@ -1,4 +1,4 @@
-# RealmForge user guide (1.0.0)
+# RealmForge user guide (1.1.0)
 
 RealmForge takes you from an empty Windows PC to a running WoW server. Open **Quick Install**: it shows every stage,
 detects what is already done and leads you to the next one. Each stage has its own page:
